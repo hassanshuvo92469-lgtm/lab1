@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Basic Lithuanian Encoding and Page Info -->
+  <meta charset="UTF-8">
+  <meta name="description" content="laboratory task">
+  <meta name="keywords" content="HTML, laboratory task, VILNIUS TECH, Tasnimul Hasan">
+  <meta name="author" content="Tasnimul Hasan">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Lab One</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <h1>Hello, my name is Tasnimul Hasan</h1>
+  <p>This is my 1st task.</p>
+</body>
+</html>
